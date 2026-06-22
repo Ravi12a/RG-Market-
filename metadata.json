@@ -1,0 +1,6 @@
+{
+  "name": "RG Market",
+  "description": "A modern digital products marketplace with Firebase authentication, Firestore, and an AI shopping assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
